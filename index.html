@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>UrbanFit Store</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header">
+        <div class="header-left">
+            <img src="img/logo.jpg" class="logo-icon">
+            <div class="logo-text-container">
+                <h1 class="logo-title">UrbanFit Store</h1>
+                <p class="logo-slogan">Estilo que te mueve.</p>
+            </div>
+        </div>
+
+        <nav class="header-nav">
+            <a href="#categorias">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="#nosotros">Puntos de interes</a>
+        </nav>
+
+        <div class="header-right">
+            <button id="accessibility-btn" class="icon-btn">♿</button>
+            <div id="cart-icon-wrapper">
+                <button id="cart-btn" onclick="window.location.href='carrito.html'" class="icon-btn">🛒</button>
+                <span id="cart-count" class="cart-count hidden">0</span>
+            </div>
+            <div id="userBox"></div>
+        </div>
+    </header>
+
+
+    <!-- PANEL DE ACCESIBILIDAD -->
+    <div class="accessibility-panel" id="accessibility-panel">
+
+        <h4>Accesibilidad</h4>
+
+        <div class="acc-section">
+            <label>Tamaño de letra:</label>
+            <button class="font-size-btn" data-size="small">Pequeña</button>
+            <button class="font-size-btn" data-size="normal">Normal</button>
+            <button class="font-size-btn" data-size="large">Grande</button>
+        </div>
+
+        <div class="acc-section">
+            <label>Tipo de letra:</label>
+            <button class="font-type-btn" data-type="sans">Sans</button>
+            <button class="font-type-btn" data-type="serif">Serif</button>
+            <button class="font-type-btn" data-type="mono">Mono</button>
+        </div>
+
+    </div>
+
+    <!-- ============================
+        SECCIÓN DE CATEGORÍAS
+    =============================== -->
+    <section id="categorias" class="section-container">
+        <h2>Categorías</h2>
+        <div id="categories-grid" class="categories-grid"></div>
+
+    </section>
+
+
+
+    <!-- ============================
+        FAQ
+    =============================== -->
+    <section id="faq" class="section-container">
+        <h2>Preguntas Frecuentes</h2>
+
+        <div class="faq-item">
+            <button class="faq-question">¿Cómo realizo una compra?</button>
+            <div class="faq-answer">
+                <p>Agrega tus productos al carrito, completa tu información y finaliza la compra.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">¿Cuánto tarda el envío?</button>
+            <div class="faq-answer">
+                <p>El envío tarda entre 3 y 7 días hábiles dependiendo de tu ubicación.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">¿Puedo devolver mis productos?</button>
+            <div class="faq-answer">
+                <p>Sí, contamos con devoluciones dentro de los primeros 7 días.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+        NOSOTROS
+    =============================== -->
+    <section id="nosotros" class="section-container">
+        <h2>Sobre Nosotros</h2>
+        <p>
+            Somos un equipo de estudiantes apasionados por el desarrollo web, creando esta tienda en línea como proyecto
+            académico.
+            Nuestro objetivo es implementar una plataforma funcional, segura y visualmente atractiva.
+        </p>
+    </section>
+
+    <section id="contact-subscribe" class="flex-container">
+
+        <!-- IZQUIERDA: Contáctanos -->
+        <div class="left-box">
+            <h2>Contáctanos</h2>
+            <form id="contact-form">
+                <input id="name" type="text" placeholder="Tu nombre" required>
+                <input id="email" type="email" placeholder="Correo electrónico" required>
+                <textarea id="message" placeholder="Escribe tu mensaje..." required></textarea>
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </div>
+
+        <!-- DERECHA: Suscríbete -->
+        <div class="right-box">
+            <h2>Suscríbete</h2>
+            <p>Recibe un cupón de descuento exclusivo directo en tu correo</p>
+
+            <form id="subscribe-form">
+                <input id="subscribe-email" type="email" placeholder="Tu correo electrónico" required>
+                <button type="submit">Subscribirme</button>
+            </form>
+        </div>
+
+    </section>
+
+    <main>
+    </main>
+
+    <footer class="main-footer">
+
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+
+        <a href="https://instagram.com/urbanfitstore_10" target="_blank" class="social-icon instagram-icon">
+            <img src="img/instagram.jpg" alt="Instagram">
+        </a>
+
+        <p class="footer-legend">
+            Proyecto académico — UrbanFit Store 2025
+        </p>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="app.js"></script>
+    <script src="products.js"></script>
+    <script src="categories.js"></script>
+    <script src="auth.js"></script>
+    <script src="contact.js"></script>
+    <script src="subscribe.js"></script>
+
+
+
+</body>
+
+</html>

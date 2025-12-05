@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Panel Admin | UrbanFit Store</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <img src="img/logo.jpg" class="logo-icon">
+            <div class="logo-text-container">
+                <h1 class="logo-title">UrbanFit Admin</h1>
+                <p class="logo-slogan">Control total de tu tienda</p>
+            </div>
+        </div>
+
+        <nav class="header-nav">
+            <a href="index.html">Inicio</a>
+        </nav>
+
+        <div class="header-right">
+            <button id="accessibility-btn" class="icon-btn">♿</button>
+            <div id="userBox"></div>
+        </div>
+    </header>
+
+    <div id="accessibility-panel"></div>
+
+    <main class="section-container">
+        <h2>Administrar Productos</h2>
+        <hr>
+
+        <!-- FORMULARIO PARA CREAR PRODUCTO -->
+        <section class="admin-create">
+            <h3>Crear nuevo producto</h3>
+
+            <form id="create-product-form">
+                <input type="text" id="new-name" placeholder="Nombre" required>
+                <textarea id="new-description" placeholder="Descripción" required></textarea>
+                <input type="number" id="new-price" placeholder="Precio" required>
+                <input type="number" id="new-inventory" placeholder="Inventario" required>
+                <input type="text" id="new-image" placeholder="URL de Imagen" required>
+                <input type="number" id="new-category" placeholder="ID Categoría" required>
+                <select id="new-sale">
+                    <option value="0">Sin descuento</option>
+                    <option value="1">En descuento</option>
+                </select>
+
+                <button type="submit" class="admin-btn">Crear Producto</button>
+            </form>
+        </section>
+
+        <hr>
+        <!-- FORMULARIO PARA EDITAR PRODUCTO -->
+        <section id="edit-section" class="admin-edit" style="display:none;">
+            <h3>Editar producto</h3>
+
+            <form id="edit-product-form">
+                <input type="hidden" id="edit-id">
+
+                <input type="text" id="edit-name" placeholder="Nombre" required>
+                <textarea id="edit-description" placeholder="Descripción" required></textarea>
+                <input type="number" id="edit-price" placeholder="Precio" required>
+                <input type="number" id="edit-inventory" placeholder="Inventario" required>
+                <input type="text" id="edit-image" placeholder="URL Imagen" required>
+                <input type="number" id="edit-category" placeholder="ID Categoría" required>
+                <select id="edit-sale">
+                    <option value="0">Sin descuento</option>
+                    <option value="1">En descuento</option>
+                </select>
+
+                <button type="submit" class="admin-btn">Guardar Cambios</button>
+                <button id="cancel-edit" class="admin-btn" type="button">Cancelar</button>
+            </form>
+        </section>
+
+        <hr>
+
+
+        <table class="admin-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Producto</th>
+                    <th>Precio</th>
+                    <th>Stock</th>
+                    <th>Visible</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="admin-products"></tbody>
+        </table>
+        <h2>Gráfica de Ventas</h2>
+        <canvas id="salesChart" width="400" height="200"></canvas>
+        
+        <hr>
+        
+        <h2>Total de Ventas</h2>
+        <p id="total-sales" class="stats-box">$0.00 MXN</p>
+        
+        <hr>
+        
+        <h2>Reporte de Existencias por Categoría</h2>
+        <table class="admin-table">
+            <thead>
+                <tr>
+                    <th>Categoría</th>
+                    <th>Existencias Totales</th>
+                </tr>
+            </thead>
+            <tbody id="stock-report"></tbody>
+        </table>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 UrbanFit Store — Panel Admin</p>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="auth.js"></script>
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

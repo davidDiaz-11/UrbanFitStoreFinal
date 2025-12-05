@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Checkout | UrbanFit Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <img src="img/logo.jpg" class="logo-icon">
+            <div class="logo-text-container">
+                <h1 class="logo-title">UrbanFit Store</h1>
+                <p class="logo-slogan">Estilo que te mueve.</p>
+            </div>
+        </div>
+
+        <nav class="header-nav">
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="carrito.html">Carrito</a>
+        </nav>
+
+        <div class="header-right">
+            <button id="accessibility-btn" class="icon-btn">♿</button>
+            <button onclick="window.location.href='carrito.html'" class="icon-btn">🛒</button>
+            <div id="userBox"></div>
+        </div>
+    </header>
+
+    <div id="accessibility-panel"></div>
+
+    <main class="section-container">
+        <h2>Finalizar Compra</h2>
+
+        <form id="checkoutForm" class="auth-container">
+
+            <h3>Datos de Envío</h3>
+
+            <input type="text" id="shipping_name" placeholder="Nombre completo" required>
+            <input type="text" id="shipping_address" placeholder="Dirección" required>
+            <input type="text" id="shipping_city" placeholder="Ciudad" required>
+            <input type="text" id="shipping_postal" placeholder="Código Postal" required>
+            <h3>Cupón de Descuento</h3>
+            
+            <div class="coupon-box">
+                <input type="text" id="coupon_code" placeholder="Ingresa tu cupón">
+                <button type="button" id="apply-coupon-btn" class="btn-principal">Aplicar Cupón</button>
+                <p id="coupon-message" style="color:red; display:none;"></p>
+            </div>
+
+            <select id="shipping_country" required>
+                <option value="">Selecciona un país</option>
+                <option value="México">México</option>
+                <option value="Estados Unidos">Estados Unidos</option>
+                <option value="España">España</option>
+            </select>
+
+            <h3>Método de Pago</h3>
+            
+            <select id="payment_method" required>
+                <option value="">Selecciona método</option>
+                <option value="tarjeta">Tarjeta</option>
+                <option value="paypal">PayPal</option>
+                <option value="oxxo">Oxxo</option>
+            </select>
+            <div id="payment-simulation" class="payment-sim-box"></div>
+            <h3>Resumen del Pedido</h3>
+            
+            <div id="order-summary" class="order-summary-box">
+                <p id="summary-subtotal">Subtotal: $0.00</p>
+                <p id="summary-discount" style="color:green; display:none;">Descuento: -$0.00</p>
+                <p id="summary-tax">Impuestos: $0.00</p>
+                <p id="summary-shipping">Envío: $0.00</p>
+                <hr>
+                <h3 id="summary-total">Total: $0.00</h3>
+            </div>
+
+
+            <button type="submit" class="btn-principal">Completar Compra</button>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 UrbanFit Store — Proyecto Académico</p>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="auth.js"></script>
+    <script src="checkout.js"></script>
+</body>
+
+</html>

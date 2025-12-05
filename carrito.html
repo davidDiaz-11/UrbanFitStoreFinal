@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Carrito | UrbanFit Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header UrbanFit -->
+    <header class="main-header">
+        <div class="header-left">
+            <img src="img/logo.jpg" class="logo-icon">
+            <div class="logo-text-container">
+                <h1 class="logo-title">UrbanFit Store</h1>
+                <p class="logo-slogan">Estilo que te mueve.</p>
+            </div>
+        </div>
+
+        <nav class="header-nav">
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+        </nav>
+
+        <div class="header-right">
+            <button id="accessibility-btn" class="icon-btn">♿</button>
+            <button id="cart-btn" onclick="window.location.href='carrito.html'" class="icon-btn">🛒</button>
+            <div id="userBox"></div>
+        </div>
+    </header>
+
+    <!-- Panel de Accesibilidad -->
+    <div id="accessibility-panel">
+        <h3>Accesibilidad</h3>
+        <p>Tamaño de letra:</p>
+        <button class="font-size-btn" data-size="small">Pequeña</button>
+        <button class="font-size-btn" data-size="normal">Normal</button>
+        <button class="font-size-btn" data-size="large">Grande</button>
+
+        <p>Tipo de letra:</p>
+        <button class="font-type-btn" data-type="sans">Sans</button>
+        <button class="font-type-btn" data-type="serif">Serif</button>
+        <button class="font-type-btn" data-type="mono">Mono</button>
+
+        <p>Tema:</p>
+        <button id="theme-toggle">🌙</button>
+    </div>
+
+    <main class="section-container">
+        <h2>Tu Carrito</h2>
+
+        <div id="cart-items" class="cart-list"></div>
+
+        <div id="cart-summary" class="cart-summary">
+            <h3>Resumen</h3>
+            <p id="subtotal">Subtotal: $0.00</p>
+            <button id="checkout-btn" class="btn-principal">Finalizar Compra</button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 UrbanFit Store — Proyecto Académico</p>
+    </footer>
+
+    <script src="app.js"></script> <!-- DEFINE API_URL -->
+    <script src="auth.js"></script>
+    <script src="products.js"></script> <!-- también usa API_URL -->
+    <script src="cart.js"></script> <!-- usa API_URL ya definida -->
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const btn = document.getElementById("checkout-btn");
+
+            btn.addEventListener("click", () => {
+                const token = localStorage.getItem("token");
+
+                if (!token) {
+                    alert("Debes iniciar sesión para completar la compra.");
+                    window.location.href = "login.html";
+                    return;
+                }
+
+                // Redirigir al checkout
+                window.location.href = "checkout.html";
+            });
+        });
+    </script>
+
+</body>
+
+</html>

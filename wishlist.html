@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Lista de Deseos | UrbanFit Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="header-left">
+            <img src="img/logo.jpg" class="logo-icon">
+            <div class="logo-text-container">
+                <h1 class="logo-title">UrbanFit Store</h1>
+                <p class="logo-slogan">Estilo que te mueve.</p>
+            </div>
+        </div>
+
+        <nav class="header-nav">
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+        </nav>
+
+        <div class="header-right">
+            <button id="accessibility-btn" class="icon-btn">♿</button>
+            <button onclick="window.location.href='carrito.html'" class="icon-btn">🛒</button>
+            <button onclick="window.location.href='wishlist.html'" class="icon-btn">❤️</button>
+            <div id="userBox"></div>
+        </div>
+    </header>
+
+    <main class="section-container">
+        <h2>Mi Lista de Deseos ❤️</h2>
+        <div id="wishlist-items" class="wishlist-list"></div>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 UrbanFit Store — Proyecto Académico</p>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="auth.js"></script>
+    <script src="wishlist.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UrbanFit Store | Registro</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="main-header">
+        <div class="header-left">
+            <img src="img/logo.jpg" class="logo-icon">
+            <div class="logo-text-container">
+                <h1 class="logo-title">UrbanFit Store</h1>
+                <p class="logo-slogan">Estilo que te mueve.</p>
+            </div>
+        </div>
+    
+        <nav class="header-nav">
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="nosotros.html">Nosotros</a>
+        </nav>
+    
+        <div class="header-right">
+            <button id="accessibility-btn" class="icon-btn">♿</button>
+            <button id="cart-btn" class="icon-btn">🛒</button>
+            <div id="userBox"></div>
+        </div>
+    </header>
+
+
+    <!-- PANEL ACCESIBILIDAD -->
+    <div id="accessibility-panel">
+        <h3>Accesibilidad</h3>
+
+        <p>Tamaño de letra:</p>
+        <button class="font-size-btn" data-size="small">Pequeña</button>
+        <button class="font-size-btn" data-size="normal">Normal</button>
+        <button class="font-size-btn" data-size="large">Grande</button>
+
+        <p>Tipo de letra:</p>
+        <button class="font-type-btn" data-type="sans">Sans</button>
+        <button class="font-type-btn" data-type="serif">Serif</button>
+        <button class="font-type-btn" data-type="mono">Mono</button>
+
+        <p>Tema:</p>
+        <button id="theme-toggle">🌙</button>
+    </div>
+
+    <!-- FORM DE REGISTRO -->
+    <main class="auth-container">
+        <h2>Crear Cuenta</h2>
+
+        <form id="registerForm">
+            <input type="text" id="name" placeholder="Nombre completo" required>
+            <input type="email" id="email" placeholder="Correo electrónico" required>
+            <input type="password" id="password" placeholder="Contraseña" required>
+            <input type="password" id="confirmPassword" placeholder="Repetir contraseña" required>
+
+            <button type="submit" class="btn-principal">Registrar</button>
+        </form>
+
+        <p>¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 UrbanFit Store — Proyecto Académico de Programación Web</p>
+    </footer>
+
+    <script src="app.js"></script>
+    <script src="auth.js"></script>
+</body>
+
+</html>
